@@ -1,5 +1,5 @@
 # robots.txt — 몸반테라피 (MOMBAN THERAPY)
-# 사이트: https://yoosanghyun1.github.io/-/
+# 사이트: https://momban.kr/
 # 배포 주소가 바뀌면 맨 아래 Sitemap 주소를 함께 바꿔 주세요.
 # 검색엔진과 AI 검색 크롤러 모두에게 전체 페이지 공개를 허용합니다.
 
@@ -51,4 +51,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://yoosanghyun1.github.io/-/sitemap.xml
+Sitemap: https://momban.kr/sitemap.xml
